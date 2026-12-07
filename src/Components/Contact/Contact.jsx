@@ -82,9 +82,9 @@ const Contact = () => {
         </p>
 
         <ul className="contact__tags">
-          <li>20 h/week from 15 Oct 2026</li>
+          <li>20 h/week · available now</li>
           <li>Open to relocate</li>
-          <li>English B2 · German B1</li>
+          <li>English fluent · German B1</li>
         </ul>
 
         <ul className="contact__cards">

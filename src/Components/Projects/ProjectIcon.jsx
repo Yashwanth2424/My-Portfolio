@@ -24,6 +24,14 @@ export const ChartIcon = () => (
   </svg>
 )
 
+export const ServerIcon = () => (
+  <svg {...svgProps}>
+    <rect x="3.5" y="4" width="17" height="6.5" rx="2" />
+    <rect x="3.5" y="13.5" width="17" height="6.5" rx="2" />
+    <path d="M7.5 7.25h.01M7.5 16.75h.01M12 7.25h4.5M12 16.75h4.5" />
+  </svg>
+)
+
 export const BoardIcon = () => (
   <svg {...svgProps}>
     <rect x="3.5" y="4" width="17" height="16" rx="3" />

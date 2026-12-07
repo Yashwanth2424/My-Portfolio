@@ -4,17 +4,12 @@ import heroPhoto from '../../assets/HeroPhotos/hero-sample.webp'
 
 const MAX_TILT = 8
 const MAX_SHIFT = 14
-const AVAILABLE_FROM = new Date('2026-10-15')
 const MOCKMENTOR_URL = 'https://mockmentor-flame.vercel.app/'
 const ACCIDENTS_URL = 'https://open-data-road-accidents.onrender.com'
 
 const clamp = (value, min, max) => Math.min(max, Math.max(min, value))
 
 const Hero = () => {
-  const availability =
-    new Date() >= AVAILABLE_FROM
-      ? 'Available now'
-      : `From ${AVAILABLE_FROM.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}`
   const heroRef = useRef(null)
   const showcaseRef = useRef(null)
 
@@ -85,9 +80,9 @@ const Hero = () => {
             Open to Werkstudent and internship roles in Germany
           </p>
           <ul className="hero__facts">
-            <li>20 h/week · {availability}</li>
+            <li>20 h/week · available now</li>
             <li>Chemnitz · open to relocate</li>
-            <li aria-label="English B2, German B1">EN B2 · DE B1</li>
+            <li aria-label="English fluent, German B1">EN fluent · DE B1</li>
           </ul>
 
           <div className="hero__ctas">

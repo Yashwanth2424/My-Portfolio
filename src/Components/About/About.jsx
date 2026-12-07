@@ -3,8 +3,8 @@ import './About.css'
 const facts = [
   { label: 'Studying', value: 'M.Sc. Web Engineering, TU Chemnitz' },
   { label: 'Based in', value: 'Chemnitz, originally from Hyderabad' },
-  { label: 'Languages', value: 'English B2, German B1' },
-  { label: 'Availability', value: '20 h/week from 15 Oct 2026' },
+  { label: 'Languages', value: 'English fluent, German B1' },
+  { label: 'Availability', value: '20 h/week · available now' },
   { label: 'Relocation', value: 'Open to relocate within Germany' },
 ]
 
@@ -23,11 +23,11 @@ const About = () => {
               I build so it can be used, not only run on my laptop.
             </p>
             <p>
-              My three projects cover different sides of the job. MockMentor is a booking
-              platform with user roles, double-booking protection in the database and an optional AI
-              practice mode. The road accidents
+              My projects cover different sides of the job. MockMentor is a booking
+              platform with login, user roles and an AI practice mode. The road accidents
               project imports about 1.5 million public records into PostgreSQL. The job tracker
-              is a TypeScript app I use for my own applications.
+              is a TypeScript app I use for my own applications. The device booking API is a
+              Python REST API where the database blocks double bookings.
             </p>
             <p>
               I am looking for a Werkstudent or internship role in frontend or full-stack web

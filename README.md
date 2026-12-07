@@ -6,7 +6,7 @@ Live site: https://yashwanth2424.github.io/My-Portfolio/
 
 ## What is on the page
 
-A single page with Hero, Projects, Skills, About, Education and Contact, plus separate Impressum and Datenschutz views. The projects section shows three case studies (MockMentor, Road Accidents Explorer, Job Tracker) with live demo and code links.
+A single page with Hero, Projects, Skills, About, Education and Contact, plus separate Impressum and Datenschutz views. The projects section shows four case studies (MockMentor, Road Accidents Explorer, Job Tracker, Device Booking API) with demo or docs links and code links.
 
 ## Tech
 

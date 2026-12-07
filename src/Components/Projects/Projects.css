@@ -16,7 +16,8 @@
 
 .projects__tabs {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
   gap: 16px;
   margin-bottom: 26px;
 }
@@ -163,6 +164,10 @@
   margin-bottom: 18px;
 }
 
+.project__stats--four {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .project__stat {
   display: flex;
   flex-direction: column;
@@ -283,9 +288,20 @@
   }
 }
 
+@media (min-width: 901px) {
+  .projects__tab-number {
+    display: none;
+  }
+}
+
 @media (max-width: 900px) {
   .project {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .projects__tabs {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 

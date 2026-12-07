@@ -19,6 +19,9 @@ export const skillGroups = [
     category: 'Backend and data',
     skills: [
       { name: 'Node.js', used: true },
+      { name: 'Python', used: true },
+      { name: 'FastAPI', used: true },
+      { name: 'SQLAlchemy', used: true },
       { name: 'Express', used: true },
       { name: 'REST APIs', used: true },
       { name: 'PostgreSQL', used: true },
@@ -38,8 +41,9 @@ export const skillGroups = [
       { name: 'Vercel', used: true },
       { name: 'Render', used: true },
       { name: 'Neon', used: true },
-      { name: 'GitHub Actions (CI)', used: true },
+      { name: 'GitHub Actions', used: true },
       { name: 'Automated testing', used: true },
+      { name: 'pytest', used: true },
       { name: 'Groq API', used: true },
       { name: 'Agile / Scrum', used: false },
     ],
@@ -47,9 +51,9 @@ export const skillGroups = [
   {
     category: 'Currently learning',
     skills: [
-      { name: 'NestJS', used: false },
-      { name: 'Google Cloud Platform', used: false },
-      { name: 'Terraform', used: false },
+      { name: 'Docker', used: false },
+      { name: 'Playwright', used: false },
+      { name: 'Java & Spring Boot', used: false },
     ],
   },
 ]

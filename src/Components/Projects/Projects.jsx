@@ -1,9 +1,9 @@
 import { useRef, useState } from 'react'
 import './Projects.css'
 import { projects } from '../../data/projects'
-import { CalendarIcon, ChartIcon, BoardIcon } from './ProjectIcon'
+import { CalendarIcon, ChartIcon, BoardIcon, ServerIcon } from './ProjectIcon'
 
-const ICONS = { calendar: CalendarIcon, chart: ChartIcon, board: BoardIcon }
+const ICONS = { calendar: CalendarIcon, chart: ChartIcon, board: BoardIcon, server: ServerIcon }
 
 const trackPointer = (event) => {
   const rect = event.currentTarget.getBoundingClientRect()
@@ -40,7 +40,7 @@ const Projects = () => {
         <p className="section-label">Projects</p>
         <h2 className="section-heading projects__heading">Selected work</h2>
         <p className="projects__intro">
-          Applications I built and deployed myself. Select one to see how it works.
+          Projects I built myself. Select one to see how it works.
         </p>
 
         <div className="projects__tabs" role="tablist" aria-label="Projects">
@@ -94,15 +94,28 @@ const Projects = () => {
               <p className="project__tagline">{project.tagline}</p>
 
               <div className="project__links">
-                <a
-                  href={project.live}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="project__link project__link--primary"
-                  aria-label={`${project.title}: live demo (opens in a new tab)`}
-                >
-                  Live demo
-                </a>
+                {project.live && (
+                  <a
+                    href={project.live}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="project__link project__link--primary"
+                    aria-label={`${project.title}: live demo (opens in a new tab)`}
+                  >
+                    Live demo
+                  </a>
+                )}
+                {project.docs && (
+                  <a
+                    href={project.docs}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="project__link project__link--primary"
+                    aria-label={`${project.title}: API documentation (opens in a new tab)`}
+                  >
+                    API docs
+                  </a>
+                )}
                 <a
                   href={project.code}
                   target="_blank"
@@ -114,7 +127,7 @@ const Projects = () => {
                 </a>
               </div>
 
-              <ul className="project__stats" aria-label={`${project.tabLabel} key facts`}>
+              <ul className={`project__stats ${project.stats.length === 4 ? 'project__stats--four' : ''}`} aria-label={`${project.tabLabel} key facts`}>
                 {project.stats.map((stat) => (
                   <li key={stat.label} className="project__stat">
                     <span className="project__stat-value">{stat.value}</span>
@@ -151,7 +164,7 @@ const Projects = () => {
                   <dd>{project.built}</dd>
                 </div>
                 <div>
-                  <dt>Key decisions</dt>
+                  <dt>{project.decisionLabel ?? 'Key decisions'}</dt>
                   <dd>{project.decision}</dd>
                 </div>
               </dl>
