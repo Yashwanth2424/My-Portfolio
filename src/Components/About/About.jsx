@@ -24,7 +24,8 @@ const About = () => {
             </p>
             <p>
               My three projects cover different sides of the job. MockMentor is a booking
-              platform with login, user roles and email notifications. The road accidents
+              platform with user roles, double-booking protection in the database and an optional AI
+              practice mode. The road accidents
               project imports about 1.5 million public records into PostgreSQL. The job tracker
               is a TypeScript app I use for my own applications.
             </p>
