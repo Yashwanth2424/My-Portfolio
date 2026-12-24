@@ -12,7 +12,7 @@ A single page with Hero, Projects, Skills, About, Education and Contact, plus se
 
 - React 18 and Vite 6
 - Plain CSS with custom properties, no UI library
-- Plus Jakarta Sans, self-hosted through `@fontsource-variable/plus-jakarta-sans`
+- Inter, self-hosted through `@fontsource-variable/inter`
 - No cookies, no analytics, no third-party requests
 - Deployed to GitHub Pages with `gh-pages`
 
