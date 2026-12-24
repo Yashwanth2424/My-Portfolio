@@ -16,7 +16,7 @@ export const projects = [
     what: 'Students book mock interviews with mentors by topic, date and time. Mentors set their weekly hours, accept or reject requests, add a meeting link and leave feedback after the interview. Admins manage users and interviews. Students can also practise with an optional AI mode that asks interview questions and gives feedback.',
     built: '28 API routes in Next.js route handlers, three roles checked in middleware and again in every route, double bookings blocked by unique indexes in the database, status changes as single conditional updates so two clicks can\'t both win, expired requests that can no longer be accepted, meeting links, and an optional AI practice mode that streams feedback from a free Groq model.',
     decision: 'Custom JWT authentication in HTTP-only cookies, Zod validation on every input, rate limiting on login, signup and booking, and unit and API tests against a real PostgreSQL database in GitHub Actions.',
-    stack: ['Next.js 16', 'React', 'PostgreSQL (Neon)', 'Prisma', 'SWR', 'Zod', 'Groq', 'GitHub Actions', 'Vercel'],
+    stack: ['Next.js 16', 'React', 'PostgreSQL (Neon)', 'Prisma', 'SWR', 'Zod', 'Groq', 'GitHub Actions', 'Docker', 'Vercel'],
     live: 'https://mockmentor-flame.vercel.app/',
     code: 'https://github.com/Yashwanth2424/mockmentor',
   },
