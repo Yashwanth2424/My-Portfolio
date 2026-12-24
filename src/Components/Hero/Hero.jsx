@@ -28,10 +28,6 @@ const Hero = () => {
     const handleMove = (event) => {
       cancelAnimationFrame(frame)
       frame = requestAnimationFrame(() => {
-        const heroRect = hero.getBoundingClientRect()
-        hero.style.setProperty('--mx', `${event.clientX - heroRect.left}px`)
-        hero.style.setProperty('--my', `${event.clientY - heroRect.top}px`)
-
         const rect = showcase.getBoundingClientRect()
         const dx = clamp((event.clientX - (rect.left + rect.width / 2)) / (window.innerWidth / 2), -1, 1)
         const dy = clamp((event.clientY - (rect.top + rect.height / 2)) / (window.innerHeight / 2), -1, 1)
@@ -62,28 +58,34 @@ const Hero = () => {
 
   return (
     <section id="hero" className="hero" ref={heroRef}>
-      <div className="hero__dots" aria-hidden="true"></div>
-      <div className="hero__spotlight" aria-hidden="true"></div>
-
       <div className="container hero__inner">
         <div className="hero__content">
-          <span className="hero__eyebrow">M.Sc. Web Engineering · TU Chemnitz</span>
+          <p className="hero__eyebrow">M.Sc. Web Engineering, TU Chemnitz</p>
           <h1 className="hero__name">Thalka<br />Yashwanth</h1>
-          <p className="hero__title">Frontend &amp; Full-Stack Web Developer</p>
+          <p className="hero__title">Frontend and Full-Stack Web Developer</p>
           <p className="hero__bio">
             I build full-stack web apps with React, Next.js, Node.js and PostgreSQL,
             from the database to the interface.
           </p>
 
-          <p className="hero__status">
-            <span className="hero__status-dot" aria-hidden="true"></span>
-            Open to Werkstudent and internship roles in Germany
-          </p>
-          <ul className="hero__facts">
-            <li>20 h/week · available now</li>
-            <li>Chemnitz · open to relocate</li>
-            <li aria-label="English fluent, German B1">EN fluent · DE B1</li>
-          </ul>
+          <dl className="hero__facts">
+            <div className="hero__fact">
+              <dt>Looking for</dt>
+              <dd>Werkstudent and internship roles in Germany</dd>
+            </div>
+            <div className="hero__fact">
+              <dt>Availability</dt>
+              <dd>20 hours per week, available now</dd>
+            </div>
+            <div className="hero__fact">
+              <dt>Location</dt>
+              <dd>Chemnitz, open to relocate</dd>
+            </div>
+            <div className="hero__fact">
+              <dt>Languages</dt>
+              <dd>English fluent, German B1</dd>
+            </div>
+          </dl>
 
           <div className="hero__ctas">
             <a href="#projects" className="hero__cta hero__cta--primary">View projects</a>
@@ -106,7 +108,7 @@ const Hero = () => {
             rel="noopener noreferrer"
             className="hero__chip hero__chip--top"
           >
-            1.5M records · open-data ETL
+            Road Accidents Platform, live
           </a>
           <div className="hero__photo">
             <img
@@ -125,7 +127,7 @@ const Hero = () => {
             className="hero__chip hero__chip--bottom"
           >
             <span className="hero__status-dot" aria-hidden="true"></span>
-            MockMentor · live on Vercel
+            MockMentor, live
           </a>
         </div>
       </div>

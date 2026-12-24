@@ -6,29 +6,26 @@
 
 :root {
   --color-bg: #FFFFFF;
-  --color-bg-alt: #F1F5F9;
+  --color-bg-alt: #F5F5F4;
   --color-surface: #FFFFFF;
-  --color-text: #0F172A;
-  --color-text-muted: #475569;
-  --color-border: #E2E8F0;
+  --color-text: #0A0A0A;
+  --color-text-muted: #525252;
+  --color-border: #D4D4D4;
+  --color-rule: #0A0A0A;
   --color-accent: #1D4ED8;
   --color-accent-hover: #1E40AF;
-  --color-accent-soft: #EFF6FF;
-  --color-accent-soft-border: #BFDBFE;
+  --color-accent-soft: #F5F5F4;
+  --color-accent-soft-border: #D4D4D4;
   --color-on-accent: #FFFFFF;
 
-  --header-height: 68px;
-  --glass-bg: rgba(255, 255, 255, 0.84);
-  --glass-border: rgba(255, 255, 255, 0.9);
-  --glass-shadow: 0 8px 32px rgba(30, 41, 100, 0.08);
-  --glass-blur: 14px;
+  --header-height: 64px;
 
   --container-width: 1120px;
   --container-gutter: clamp(16px, 5vw, 32px);
-  --section-space: clamp(64px, 9vw, 112px);
+  --section-space: clamp(56px, 8vw, 96px);
 
-  --font-display: 'Plus Jakarta Sans Variable', system-ui, sans-serif;
-  --font-body: 'Plus Jakarta Sans Variable', system-ui, sans-serif;
+  --font-display: 'Inter Variable', system-ui, sans-serif;
+  --font-body: 'Inter Variable', system-ui, sans-serif;
 }
 
 html {
@@ -37,13 +34,7 @@ html {
 
 body {
   font-family: var(--font-body);
-  background-color: #F4F7FF;
-  background-image:
-    radial-gradient(800px circle at 0 0, rgba(99, 102, 241, 0.14), transparent 60%),
-    radial-gradient(800px circle at 100% 700px, rgba(29, 78, 216, 0.12), transparent 60%),
-    radial-gradient(800px circle at 0 1700px, rgba(99, 102, 241, 0.1), transparent 60%),
-    radial-gradient(800px circle at 100% 2700px, rgba(29, 78, 216, 0.1), transparent 60%);
-  background-repeat: no-repeat;
+  background-color: var(--color-bg);
   color: var(--color-text);
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
@@ -98,32 +89,22 @@ button:focus-visible {
 }
 
 .glass {
-  background: var(--glass-bg);
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(160%);
-  backdrop-filter: blur(var(--glass-blur)) saturate(160%);
-  border: 1px solid var(--glass-border);
-  box-shadow: var(--glass-shadow);
-}
-
-@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  .glass {
-    background: rgba(255, 255, 255, 0.94);
-  }
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
 }
 
 .section-label {
-  font-size: 0.8rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--color-accent);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
   margin-bottom: 12px;
 }
 
 .section-heading {
   font-family: var(--font-display);
-  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-size: clamp(1.75rem, 3.6vw, 2.25rem);
   font-weight: 700;
+  letter-spacing: -0.02em;
   line-height: 1.15;
   color: var(--color-text);
   margin-bottom: 40px;
@@ -147,7 +128,7 @@ button:focus-visible {
   left: 8px;
   z-index: 2000;
   padding: 10px 16px;
-  border-radius: 8px;
+  border-radius: 0;
   background-color: var(--color-accent);
   color: var(--color-on-accent);
   font-weight: 600;
