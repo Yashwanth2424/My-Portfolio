@@ -42,6 +42,7 @@ export const skillGroups = [
       { name: 'Render', used: true },
       { name: 'Neon', used: true },
       { name: 'GitHub Actions', used: true },
+      { name: 'Docker', used: true },
       { name: 'Automated testing', used: true },
       { name: 'pytest', used: true },
       { name: 'Groq API', used: true },
@@ -51,7 +52,6 @@ export const skillGroups = [
   {
     category: 'Currently learning',
     skills: [
-      { name: 'Docker', used: false },
       { name: 'Playwright', used: false },
       { name: 'Java & Spring Boot', used: false },
     ],
