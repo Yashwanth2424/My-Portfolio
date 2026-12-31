@@ -1,9 +1,9 @@
 import { useRef, useState } from 'react'
 import './Projects.css'
 import { projects } from '../../data/projects'
-import { CalendarIcon, ChartIcon, BoardIcon, ServerIcon } from './ProjectIcon'
+import { CalendarIcon, ChartIcon, BoardIcon, ServerIcon, CardsIcon } from './ProjectIcon'
 
-const ICONS = { calendar: CalendarIcon, chart: ChartIcon, board: BoardIcon, server: ServerIcon }
+const ICONS = { calendar: CalendarIcon, chart: ChartIcon, board: BoardIcon, server: ServerIcon, cards: CardsIcon }
 
 const trackPointer = (event) => {
   const rect = event.currentTarget.getBoundingClientRect()

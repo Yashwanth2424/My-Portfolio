@@ -38,3 +38,11 @@ export const BoardIcon = () => (
     <path d="M9.5 4v16M15 4v16" />
   </svg>
 )
+
+export const CardsIcon = () => (
+  <svg {...svgProps}>
+    <rect x="3.5" y="3.5" width="11" height="15" rx="2.5" />
+    <path d="M17.5 6.5h.5a2.5 2.5 0 0 1 2.5 2.5v9a2.5 2.5 0 0 1-2.5 2.5h-6a2.5 2.5 0 0 1-2-1" />
+    <path d="M9 8l2 3-2 3-2-3z" />
+  </svg>
+)

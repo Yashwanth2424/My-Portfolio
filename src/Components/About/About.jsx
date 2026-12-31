@@ -24,8 +24,8 @@ const About = () => {
             </p>
             <p>
               My projects cover different sides of the job. MockMentor is a booking
-              platform with login, user roles and an AI practice mode. The road accidents
-              project imports about 1.5 million public records into PostgreSQL. The job tracker
+              platform with login, user roles and an AI practice mode. Predikt is an online card
+              game that I play with my friends in real time. The road accidents project imports about 1.5 million public records into PostgreSQL. The job tracker
               is a TypeScript app I use for my own applications. The device booking API is a
               Python REST API where the database blocks double bookings.
             </p>

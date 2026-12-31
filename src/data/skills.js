@@ -9,6 +9,7 @@ export const skillGroups = [
       { name: 'HTML5', used: true },
       { name: 'CSS3', used: true },
       { name: 'Tailwind CSS', used: true },
+      { name: 'Vite', used: true },
       { name: 'SWR', used: true },
       { name: 'Leaflet', used: true },
       { name: 'Chart.js', used: true },
@@ -24,6 +25,8 @@ export const skillGroups = [
       { name: 'SQLAlchemy', used: true },
       { name: 'Express', used: true },
       { name: 'REST APIs', used: true },
+      { name: 'WebSockets', used: true },
+      { name: 'Cloudflare Workers', used: true },
       { name: 'PostgreSQL', used: true },
       { name: 'Prisma ORM', used: true },
       { name: 'Zod', used: true },
@@ -44,6 +47,8 @@ export const skillGroups = [
       { name: 'GitHub Actions', used: true },
       { name: 'Docker', used: true },
       { name: 'Automated testing', used: true },
+      { name: 'Vitest', used: true },
+      { name: 'Playwright', used: true },
       { name: 'pytest', used: true },
       { name: 'Groq API', used: true },
       { name: 'Agile / Scrum', used: false },
@@ -52,7 +57,6 @@ export const skillGroups = [
   {
     category: 'Currently learning',
     skills: [
-      { name: 'Playwright', used: false },
       { name: 'Java & Spring Boot', used: false },
     ],
   },
